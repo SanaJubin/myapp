@@ -1,0 +1,30 @@
+# Add content to .gitignore
+@"
+# Django
+*.pyc
+__pycache__/
+*.sqlite3
+db.sqlite3
+*.log
+
+# Environment variables
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Static files
+staticfiles/
+media/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+"@ | Set-Content .gitignore
